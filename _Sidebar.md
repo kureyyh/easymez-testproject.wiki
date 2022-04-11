@@ -3,4 +3,5 @@
 **[2. Context-Based-Research](https://github.com/kureyyh/easymez/wiki/Context-Based-Research)**\
 **[3. Preparation-for-Life-Long-Learning](https://github.com/kureyyh/easymez/wiki/Preparation-for-Life-Long-Learning)**\
 **[4. Scalable-Architectures](https://github.com/kureyyh/easymez/wiki/Scalable-Architectures)**\
-**[5. Development-and-Operations-(DevOps)](https://github.com/kureyyh/easymez/wiki/Development-and-Operations-(DevOps))**
+**[5. Development-and-Operations-(DevOps)](https://github.com/kureyyh/easymez/wiki/Development-and-Operations-(DevOps))**\
+**[6. Cloud-Services](https://github.com/kureyyh/easymez/wiki/Cloud-Services)**
