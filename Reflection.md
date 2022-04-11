@@ -8,7 +8,7 @@ We came far when it comes to the group project. Everyone has their own deliverab
 I have updated my software architecture for the individual project, which is still not completed, but it is very close. Therefore I have already started with my actual service implantation. Besides that, I have updated my demo application from 4 services to 10 services, and I have learned a lot about communication between the services with a message broker. When the demo application was finished, I deployed it on google cloud with a load balancer that connects to the public.
 Overall I am very happy with the group and the individual project. 
 
-**Sprint 2**
-**Sprint 3**
-**Sprint 4**
-**Sprint 5**
+**Sprint 2**\
+**Sprint 3**\
+**Sprint 4**\
+**Sprint 5**\
