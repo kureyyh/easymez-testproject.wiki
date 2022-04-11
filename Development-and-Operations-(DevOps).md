@@ -43,3 +43,13 @@ is to develop the services, for example, the Facebook service. The development o
 present in the following sprint. But to do so, first, I have created a developer's Facebook account for
 creating a webhook and a refresh token, which I need to send messages to clients.
 
+***
+## Reflection on progress
+
+**2.0 Sprint 0: Kubernetes and message-broker**\
+During this sprint, I have mainly focused on the development part. I have learned multiple new things
+about Kubernetes and the data flow between the services. There are parts that I want to change in the
+application, for example, applying my business requirements rather than dummy services. For the rest, I
+am happy with the results.
+
+
