@@ -5,3 +5,4 @@
 **[4. Scalable-Architectures](https://github.com/kureyyh/easymez/wiki/Scalable-Architectures)**\
 **[5. Development-and-Operations-(DevOps)](https://github.com/kureyyh/easymez/wiki/Development-and-Operations-(DevOps))**\
 **[6. Cloud-Services](https://github.com/kureyyh/easymez/wiki/Cloud-Services)**
+**[7. Security-by-Design](https://github.com/kureyyh/easymez/wiki/Security-by-Design)**
