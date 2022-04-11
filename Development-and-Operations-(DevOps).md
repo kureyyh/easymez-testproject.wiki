@@ -13,3 +13,5 @@
 | 2.3 | Sprint 3    | Individual project |       |
 | 1.4 | Sprint 4    | Group project      |       |
 | 2.4 | Sprint 4    | Individual project |       |
+
+**_Substantiation_**
