@@ -16,7 +16,7 @@
 
 
 ## Substantiation
-_`**2.0 Sprint 0: Kubernetes and message-broker**\_
+_**2.0 Sprint 0: Kubernetes and message-broker**_\
 While working on my project, I created a Kubernetes cluster with four a five services. Those services
 communicate with each other with NATS-streaming, a message broker. By using this message broker I
 have learned various new things. For example, how to set it up and the downside of using a plain
