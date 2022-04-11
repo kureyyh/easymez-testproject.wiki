@@ -4,10 +4,10 @@
 | ID  | Description | Type               | Level |
 |-----|-------------|--------------------|-------|
 | 1.0 | Sprint 0    | Group project      |       |
-| 2.0 | Sprint 0 Kubernetes and message-broker| Individual project |       |
+| 2.0 | Sprint 0 Kubernetes and message-broker| Individual project |Orienting|
 | 1.1 | Sprint 1    | Group project      |       |
-| 2.1 | Sprint 1 Kubernetes, message-broker and CI/CD    | Individual project |       |
-| 1.2 | Sprint 2 Message Broker (Rabbitmq)     | Group project      |       |
+| 2.1 | Sprint 1 Kubernetes, message-broker and CI/CD|Individual project |Beginning|
+| 1.2 | Sprint 2 Message Broker (Rabbitmq)     |Group project|Beginning|
 | 2.2 | Sprint 2    | Individual project |       |
 | 1.3 | Sprint 3    | Group project      |       |
 | 2.3 | Sprint 3    | Individual project |       |
