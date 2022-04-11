@@ -10,4 +10,5 @@
 **[7. Security-by-Design](https://github.com/kureyyh/easymez/wiki/Security-by-Design)**\
 **[8. Distributed-Data](https://github.com/kureyyh/easymez/wiki/Distributed-Data)**
 ## Reflection
+**[Reflection](https://github.com/kureyyh/easymez/wiki/Reflection)**
 ## Conclusion
