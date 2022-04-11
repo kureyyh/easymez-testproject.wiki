@@ -12,3 +12,4 @@
 ## Reflection
 **[Reflection](https://github.com/kureyyh/easymez/wiki/Reflection)**
 ## Conclusion
+**[Conclusion](https://github.com/kureyyh/easymez/wiki/Conclusion)**
