@@ -43,7 +43,6 @@ is to develop the services, for example, the Facebook service. The development o
 present in the following sprint. But to do so, first, I have created a developer's Facebook account for
 creating a webhook and a refresh token, which I need to send messages to clients.
 
-***
 ## Reflection on progress
 
 **2.0 Sprint 0: Kubernetes and message-broker**\
