@@ -17,7 +17,7 @@
 
 ## Substantiation
 
-**1.1 Sprint 0: Kubernetes and message-broker**\
+**2.0 Sprint 0: Kubernetes and message-broker**\
 While working on my project, I created a Kubernetes cluster with four a five services. Those services
 communicate with each other with NATS-streaming, a message broker. By using this message broker I
 have learned various new things. For example, how to set it up and the downside of using a plain
@@ -33,4 +33,13 @@ Joep and I worked on the message broker. The message broker is not included in t
 have created it as a side project. The message broker can send and retrieve messages between different
 services.
 
+**2.1 Sprint 1 Kubernetes and message-broker:** \
+I extended the demo application from 4 services to 10 services. These services work together with a
+message broker and these services listen and publish the corresponding messages.
+
+The next part was to create the services defined in the architecture. The benefit of the demo application
+is that the message broker is already created and the message broker can be reused. The only thing left
+is to develop the services, for example, the Facebook service. The development of those services will be
+present in the following sprint. But to do so, first, I have created a developer's Facebook account for
+creating a webhook and a refresh token, which I need to send messages to clients.
 
