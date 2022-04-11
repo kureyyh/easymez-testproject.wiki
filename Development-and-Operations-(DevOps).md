@@ -6,8 +6,8 @@
 | 1.0 | Sprint 0    | Group project      |       |
 | 2.0 | Sprint 0 Kubernetes and message-broker| Individual project |       |
 | 1.1 | Sprint 1    | Group project      |       |
-| 2.1 | Sprint 1    | Individual project |       |
-| 1.2 | Sprint 2    | Group project      |       |
+| 2.1 | Sprint 1 Kubernetes, message-broker and CI/CD    | Individual project |       |
+| 1.2 | Sprint 2 Message Broker (Rabbitmq)     | Group project      |       |
 | 2.2 | Sprint 2    | Individual project |       |
 | 1.3 | Sprint 3    | Group project      |       |
 | 2.3 | Sprint 3    | Individual project |       |
@@ -33,7 +33,7 @@ Joep and I worked on the message broker. The message broker is not included in t
 have created it as a side project. The message broker can send and retrieve messages between different
 services.
 
-**2.1 Sprint 1: Kubernetes and message-broker** \
+**2.1 Sprint 1: Kubernetes, message-broker and CI/CD** \
 I extended the demo application from 4 services to 10 services. These services work together with a
 message broker and these services listen and publish the corresponding messages.
 
