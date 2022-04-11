@@ -15,7 +15,7 @@
 | 2.4 | Sprint 4    | Individual project |       |
 
 
-## Substantiation\
+## Substantiation
 
 **1.1: Sprint 0 Kubernetes and message-broker**\
 While working on my project, I created a Kubernetes cluster with four a five services. Those services
