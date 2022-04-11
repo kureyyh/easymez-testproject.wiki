@@ -26,5 +26,11 @@ because it will be quite easy to mess it up when a message is sent to the other 
 order of those messages will be mixed up. If the latest message will be processed before the first one, it
 will be a big issue. Therefore using a version attribute is a fix for this issue.
 I also worked for the first time with Typescript in NodeJS. I have applied the OOP pattern, which is a huge
-step up.
+step up.\
+
+**1.2 Sprint 2: Message Broker (Rabbitmq)**\
+Joep and I worked on the message broker. The message broker is not included in the project, but we
+have created it as a side project. The message broker can send and retrieve messages between different
+services.
+
 
