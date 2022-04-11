@@ -1,1 +1,9 @@
-Introduction
+This document is created to give the readers an inside, guide of my deliverables. On each deliverable is an indicator of what the status of my progression is. With these indicators I can keep track of where I am, and what I still need to do. The goal is to have every deliverables or the learning outcome at least a satisfactory. Every deliverable that is mentioned in this document will be linked to an document, or a URL.
+
+In the previous semester, which is the internship I have learned the concept of microservices. Working with docker, docker-compose and service meshes. Due to the internship I have already the basic knowledge of microservices.  The things that are new to me is Kubernetes, but while doing a small research about Kubernetes, I find Kubernetes and microservices quite interesting and happy to learn more about it.
+
+For the group project we have are a group of 6 members, and we are working on a project called Decentralized Data Storage by Globe Protocol. During this semester we are creating a application for end users. This application provides the clients control over their own data.
+
+For the individual project I am going to create an omnichannel for companies (B2B). A omnichannel is an application to make the business logic better, from Sales to Customer Journey. In this case I am focussing on the customer service and make it better by creating a platform for employees of a company. In this platform all the incoming messages of the clients are gathered in a central place of the platform. This makes it easier for the employees to find and reply the messages back to the user.     
+
+What I want to learn this semester is to create a secure Kubernetes cluster with a secure communication design pattern that I can monitor with observability. Deploying the cluster on cloud services with a CI/CD to prevent code errors.  I want also to improve my personal development because I can be chaotic sometimes and I am sure that I can improve myself.
