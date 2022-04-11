@@ -10,7 +10,7 @@ Substantiation
 
 | ID  | Description | Type | Level |
 |-----|-------------|------|-------|
-| 1.1 | Sprint 0    | Indi | Or    |
+| 1.1 | Sprint 0    | Individual | OrHOND    |
 | 1.1 | Sprint 0    | Indi | Or    |
 | 1.1 | Sprint 0    | Indi | Or    |
 
