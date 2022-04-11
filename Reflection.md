@@ -11,4 +11,4 @@ Overall I am very happy with the group and the individual project.
 **Sprint 2**\
 **Sprint 3**\
 **Sprint 4**\
-**Sprint 5**\
+**Sprint 5**
