@@ -1,3 +1,4 @@
+## Introduction\
 ## Learning Outcome
 **[1. Developing-Enterprise-Software-as-a-Team-Effort](https://github.com/kureyyh/easymez/wiki/Developing-Enterprise-Software-as-a-Team-Effort)**\
 **[2. Context-Based-Research](https://github.com/kureyyh/easymez/wiki/Context-Based-Research)**\
@@ -7,3 +8,5 @@
 **[6. Cloud-Services](https://github.com/kureyyh/easymez/wiki/Cloud-Services)**\
 **[7. Security-by-Design](https://github.com/kureyyh/easymez/wiki/Security-by-Design)**\
 **[8. Distributed-Data](https://github.com/kureyyh/easymez/wiki/Distributed-Data)**
+## Reflection\
+## Conclusion
