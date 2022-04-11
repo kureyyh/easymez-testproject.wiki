@@ -33,7 +33,7 @@ Joep and I worked on the message broker. The message broker is not included in t
 have created it as a side project. The message broker can send and retrieve messages between different
 services.
 
-**2.1 Sprint 1 Kubernetes and message-broker:** \
+**2.1 Sprint 1: Kubernetes and message-broker:=** \
 I extended the demo application from 4 services to 10 services. These services work together with a
 message broker and these services listen and publish the corresponding messages.
 
