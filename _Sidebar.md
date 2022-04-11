@@ -1,4 +1,4 @@
 ## Learning Outcome
 **[1. Developing-Enterprise-Software-as-a-Team-Effort](https://github.com/kureyyh/easymez/wiki/Developing-Enterprise-Software-as-a-Team-Effort)**\
-**[2. Context-Based-Research](https://github.com/kureyyh/easymez/wiki/Context-Based-Research)**
+**[2. Context-Based-Research](https://github.com/kureyyh/easymez/wiki/Context-Based-Research)**\
 **[3. Preparation-for-Life-Long-Learning](https://github.com/kureyyh/easymez/wiki/Preparation-for-Life-Long-Learning)**
