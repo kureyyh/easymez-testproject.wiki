@@ -4,7 +4,7 @@
 | ID  | Description | Type               | Level |
 |-----|-------------|--------------------|-------|
 | 1.0 | Sprint 0    | Group project      |       |
-| 2.0 | Sprint 0    | Individual project |       |
+| 2.0 | Sprint 0 Kubernetes and message-broker| Individual project |       |
 | 1.1 | Sprint 1    | Group project      |       |
 | 2.1 | Sprint 1    | Individual project |       |
 | 1.2 | Sprint 2    | Group project      |       |
@@ -15,4 +15,16 @@
 | 2.4 | Sprint 4    | Individual project |       |
 
 
-## Substantiation
+## Substantiation\
+
+**1.1: Sprint 0 Kubernetes and message-broker**\
+While working on my project, I created a Kubernetes cluster with four a five services. Those services
+communicate with each other with NATS-streaming, a message broker. By using this message broker I
+have learned various new things. For example, how to set it up and the downside of using a plain
+message broker without adding functionalities. I have learned to add a version attribute to a model
+because it will be quite easy to mess it up when a message is sent to the other service. After all, the
+order of those messages will be mixed up. If the latest message will be processed before the first one, it
+will be a big issue. Therefore using a version attribute is a fix for this issue.
+I also worked for the first time with Typescript in NodeJS. I have applied the OOP pattern, which is a huge
+step up.
+
