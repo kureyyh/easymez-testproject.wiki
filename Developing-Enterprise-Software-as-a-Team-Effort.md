@@ -8,10 +8,12 @@ ID	Description	Type	Niveau
 
 Substantiation
 
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| ID  | Description | Type | Level |
+|-----|-------------|------|-------|
+| 1.1 | Sprint 0    | Indi | Or    |
+| 1.1 | Sprint 0    | Indi | Or    |
+| 1.1 | Sprint 0    | Indi | Or    |
+
 
 1.1: Sprint 0
 
