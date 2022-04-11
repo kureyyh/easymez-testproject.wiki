@@ -4,5 +4,6 @@
 **[3. Preparation-for-Life-Long-Learning](https://github.com/kureyyh/easymez/wiki/Preparation-for-Life-Long-Learning)**\
 **[4. Scalable-Architectures](https://github.com/kureyyh/easymez/wiki/Scalable-Architectures)**\
 **[5. Development-and-Operations-(DevOps)](https://github.com/kureyyh/easymez/wiki/Development-and-Operations-(DevOps))**\
-**[6. Cloud-Services](https://github.com/kureyyh/easymez/wiki/Cloud-Services)**
-**[7. Security-by-Design](https://github.com/kureyyh/easymez/wiki/Security-by-Design)**
+**[6. Cloud-Services](https://github.com/kureyyh/easymez/wiki/Cloud-Services)**\
+**[7. Security-by-Design](https://github.com/kureyyh/easymez/wiki/Security-by-Design)**\
+[8. Distributed-Data](https://github.com/kureyyh/easymez/wiki/Distributed-Data)
