@@ -8,6 +8,11 @@ ID	Description	Type	Niveau
 
 Substantiation
 
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
+
 1.1: Sprint 0
 
 During the first sprint we set up a Jira and confluence for keeping track of our development process and task. With the communication part of our project, we have created a discord channel. In this channel, we are publishing the group research documents.
