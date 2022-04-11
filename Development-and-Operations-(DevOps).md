@@ -51,4 +51,16 @@ about Kubernetes and the data flow between the services. There are parts that I 
 application, for example, applying my business requirements rather than dummy services. For the rest, I
 am happy with the results.
 
+**1.2 Sprint 2: Message Broker (Rabbitmq)**\
+In the beginning, we experienced some difficulties while creating the message broker. We have asked
+Dylan for little help. We discussed which services are talking with each other and the flow of the
+messages. We have developed the message broker between 2 dummy services. The next part is to
+implement this in the actual service. We still need to do one thing, transform the messages from plain
+text to JSON format.
+
+**2.1 Sprint 1: Kubernetes and message-broker** \
+During this sprint, I have learned a lot about the message broker, how to use it, and its benefit. I have
+made the message broker in interfaces for the reusability. I have created a developer's account to
+manage messaging between the employee and clients.
+
 
